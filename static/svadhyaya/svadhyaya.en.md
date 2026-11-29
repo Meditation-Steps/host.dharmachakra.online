@@ -1,6 +1,6 @@
-####                **Ánanda** **Vacanámrtam** **Part** **9**
+### **Ánanda** **Vacanámrtam** **Part** **9**
 
-#### **Chapter** **12.** **The** **Source** **of** **Internal** **Stamina** **(1)**
+### **Chapter** **12.** **The** **Source** **of** **Internal** **Stamina** 
 
 Now the question is: how is mental strength increased? _Trńádapi_ _suniicena_. It is often seen thatwhen someone says something an immediate reaction arises in a person’s mind. This is quite natural; itis not a sin. To stand in the way of sin, to retaliate or fight against it, this is natural. However, this doesnot prove how much internal stamina or force a person has. Thus it is said: _trńádapi_ _suniicena_.Mahaprabhu [Shrii Caetanya Deva] gave this instruction to his devoted disciples:
 
