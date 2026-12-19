@@ -19,11 +19,11 @@ export default function PrabhatSamgiita() {
 
       <div className="page-main">
         <div className="page-side-image">
-          <img src="/images/pratik.png" alt="Pratik" />
+          <img src="/images/Baba_portrait_framed.png" alt="Pratik" />
         </div>
 
         <div className="page-side-image">
-          <img src="/images/guru_white.jpeg" alt="Guru" />
+          <img src="/images/Baba_portrait_framed.png" alt="Guru" />
         </div>
       </div>
     </div>

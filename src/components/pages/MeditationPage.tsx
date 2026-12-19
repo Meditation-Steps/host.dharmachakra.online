@@ -42,11 +42,11 @@ export default function MeditationPage() {
     <div className="page-container" style={{ cursor: hideCursor ? "none" : "auto" }}>
       <div className="page-main">
         <div className="page-side-image">
-          <img src="/images/pratik.png" alt="Pratik" />
+          <img src="/images/Baba_portrait_framed.png" alt="Pratik" />
         </div>
 
         <div className="page-side-image">
-          <img src="/images/guru_white.jpeg" alt="Guru" />
+          <img src="/images/Baba_portrait_framed.png" alt="Guru" />
         </div>
       </div>
       <h1

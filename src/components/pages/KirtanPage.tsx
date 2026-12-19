@@ -42,11 +42,11 @@ export default function KirtanPage() {
     <div className="page-container" style={{ cursor: hideCursor ? "none" : "auto" }}>
       <div className="page-main">
         <div className="page-side-image">
-          <img src="/images/pratik.png" alt="Pratik" />
+          <img src="/images/Baba_portrait_framed.png" alt="Pratik" />
         </div>
 
         <div className="page-side-image">
-          <img src="/images/guru_white.jpeg" alt="Guru" />
+          <img src="/images/Baba_portrait_framed.png" alt="Guru" />
         </div>
       </div>
 
@@ -59,7 +59,7 @@ export default function KirtanPage() {
       >
         {t("page02.title")}
       </h1>
-      <MeditationTimer durationMinutes={30} />
+      <MeditationTimer durationMinutes={45} />
     </div>
   );
 }
